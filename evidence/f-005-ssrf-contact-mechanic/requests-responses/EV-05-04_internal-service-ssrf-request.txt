@@ -1,0 +1,21 @@
+POST /workshop/api/merchant/contact_mechanic HTTP/1.1
+Host: 127.0.0.1:8888
+Content-Length: 209
+sec-ch-ua-platform: "Windows"
+Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJhcGl0ZXN0ZXJBQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MTkxNDU5LCJleHAiOjE3OTc3OTYyNTksInJvbGUiOiJ1c2VyIn0.bxGwTEIZrBR295hEUi8Qdegu2J7_1TBxD5ZCiiqgN_bSQAssBbrNJQAOIsOeYvMGMaFdQP-lzfQxpUfGeYmGvjWsbpiw_Gix3zoSqyc0LlMobr5O6B8ZF4q2hbTQ3kCWQBkCMrzRGNuRDR0JjZ9yomD-pDEUYbOSaXQLPdbRG9XuJTls8DA15U1f_x2Slwra88BMYQH6l4qf2hXc0XQKojmG8FwBBtYvIyx2CfqyJtlYmhnLUkwDsArT-I781pgxNFDA18Nagw10JAVNIm5gFZkZRKXNNHc7vKROiFtYo9_S1vlZLQSP3iffs30Am6SrJALj_RICE9LN0sJTqnmeew
+Accept-Language: en-US,en;q=0.9
+sec-ch-ua: "Not-A.Brand";v="24", "Chromium";v="146"
+Content-Type: application/json
+sec-ch-ua-mobile: ?0
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept: */*
+Origin: http://127.0.0.1:8888
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: http://127.0.0.1:8888/contact-mechanic?VIN=519HBH5AYX3ZNKYVA
+Accept-Encoding: gzip, deflate, br
+Cookie: language=en; welcomebanner_status=dismiss; cookieconsent_status=dismiss; continueCode=VBx9pe4vnbmgNP1W5rYM6yl0ekceSqtNOIk5dVXOkLoKJwEaZzDQR238jq76; chat_session_id=98117406-3ece-473e-a2d9-0c92ad056658
+Connection: keep-alive
+
+{"mechanic_code":"TRAC_JHN","problem_details":"Routine maintenance check for my vehicle.","vin":"519HBH5AYX3ZNKYVA","mechanic_api":"http://mailhog:8025/","repeat_request_if_failed":false,"number_of_repeats":1}

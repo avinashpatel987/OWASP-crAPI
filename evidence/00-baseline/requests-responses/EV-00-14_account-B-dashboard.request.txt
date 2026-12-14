@@ -1,0 +1,18 @@
+GET /identity/api/v2/user/dashboard HTTP/1.1
+Host: 127.0.0.1:8888
+sec-ch-ua-platform: "Windows"
+Authorization: Bearer eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJhcGl0ZXN0ZXJCQGV4YW1wbGUuY29tIiwiaWF0IjoxNzk3MTc3NTgzLCJleHAiOjE3OTc3ODIzODMsInJvbGUiOiJ1c2VyIn0.bTODIYhvooBtYegMx6Ptl-IxvxGI23B5bX8ab39QnAZa4zXQNdxOKtZmi1kcjxBreQqzTKRBZfvLsr4ormGfPWaak3ns0FKpSeMqzopQaZe3W6KwVccIUx3kUjgElRuf9BpEAkcNXKSQtATrSyrKBI2BPNH-AKCtG5F7HlpHOSIcJ0A4SrCXZUmOYeukvg5RUHmF8t7Ezz0wQqcReot3GL5kdmFvXDMVeVlHd2BSbRKFou3p-DNGAuYA6jYr4agTpGzgT-7NpTrIhW7p1tGt1OavG_FTJXUxDihBpnaL_Fv39pafiTiow_ewz3HBsqDc4G6pwpYcvsiEnzgWGFIdXA
+Accept-Language: en-US,en;q=0.9
+sec-ch-ua: "Not-A.Brand";v="24", "Chromium";v="146"
+Content-Type: application/json
+sec-ch-ua-mobile: ?0
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept: */*
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: http://127.0.0.1:8888/login
+Accept-Encoding: gzip, deflate, br
+Cookie: language=en; welcomebanner_status=dismiss; cookieconsent_status=dismiss; continueCode=VBx9pe4vnbmgNP1W5rYM6yl0ekceSqtNOIk5dVXOkLoKJwEaZzDQR238jq76; chat_session_id=2dd19844-cc85-4e2f-8f4a-ae09b909baaa
+Connection: keep-alive
+

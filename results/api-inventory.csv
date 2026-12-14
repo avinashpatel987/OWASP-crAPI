@@ -1,0 +1,9 @@
+﻿API ID,Method,Path,Authentication,Observed status,Observed purpose/data,Assessment note
+API-001,GET,/identity/api/v2/user/dashboard,Bearer JWT,200 for Account A and Account B,"Profile fields including id, name, email, phone number, available_credit, video_id, and role",Identity baseline only; no vulnerability claimed from this endpoint
+API-002,GET,/identity/api/v2/vehicle/{vehicleId}/location,Bearer JWT,200 for B own vehicle; 200 for A token requesting B vehicle,"Vehicle ID, location coordinates, full name, and email",F-001: cross-account object authorization failure confirmed in one direction
+API-003,POST,/workshop/api/shop/orders,Bearer JWT,200 for quantity 1 and quantity -1,Order ID and returned credit balance,F-002: negative quantity accepted; credit returned as 100.0 after normal purchase returned 90.0
+API-004,GET,/workshop/api/shop/orders/all?limit=30&offset=0,Bearer JWT,200,Order history; captured response showed normal order ID 6,F-002 order-history baseline; normal order ID 6 observed
+API-005,GET,/identity/api/v2/user/videos/{video_id},Bearer JWT,200,Video metadata including conversion_params and profileVideo data URI,F-003: internal conversion property disclosed in response for the authenticated user’s own video
+API-006,PUT,/identity/api/v2/user/videos/{video_id},Bearer JWT,200,Updated video metadata including conversion_params,F-004: conversion_params accepted and persisted for the authenticated user’s own video
+API-007,POST,/workshop/api/merchant/contact_mechanic,Bearer JWT,200 normal mechanic URL; 200 internal MailHog URL,response_from_mechanic_api containing mechanic response or MailHog HTML,F-005: backend fetched and reflected internal service response
+API-008,GET,/verify-vehicle,Browser session cookie in original capture,200 HTML,Frontend HTML application shell,Workflow/UI evidence only; not the backend vehicle-registration operation

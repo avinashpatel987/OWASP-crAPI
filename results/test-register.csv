@@ -1,0 +1,25 @@
+﻿Test ID,Area,Test case,Result,Status,Evidence / notes
+T-001,Lab setup,Deploy crAPI with Docker Compose and verify local web response,HTTP 200 from 127.0.0.1:8888,Completed,EV-00-01 to EV-00-03
+T-002,Account setup,Register two disposable accounts and confirm dashboard identities,Account A ID 8; Account B ID 9,Completed,EV-00-04 to EV-00-09; EV-00-12 to EV-00-15
+T-003,Vehicle setup,Add one synthetic vehicle to each test account,Both vehicle dashboards captured,Completed,EV-00-05 to EV-00-08
+T-004,API discovery,Capture Account A and B dashboard API responses,HTTP 200; account-specific profile fields,Completed,EV-00-12 to EV-00-15
+T-005,Authorization,Capture Account B own vehicle-location request and response,HTTP 200 with B vehicle location and owner fields,Completed,EV-00-16 to EV-00-17; EV-01-03 to EV-01-04
+T-006,Authorization / BOLA,Use Account A token to request Account B vehicle UUID,HTTP 200 returned B vehicle location and owner fields,Confirmed — F-001,EV-01-01 to EV-01-07
+T-007,Authorization / BOLA,Reverse direction: B token requests A vehicle,No reverse-direction request/response captured,Not tested,Account A to Account B direction only; reverse direction remains untested
+T-008,Object discovery,Check the community feed for another user's vehicle UUID and use it in the vehicle-location request,No community-feed request/response or discovered UUID captured,Not tested,crAPI documentation describes vehicleid in /community/api/v2/community/posts/recent; the local discovery path was not validated
+T-009,Shop / baseline,Place normal order with quantity 1,HTTP 200; order ID 6; credit 90.0,Completed,"EV-02-01, EV-02-02, EV-02-07, EV-02-08"
+T-010,Shop / input validation,Submit purchase request with quantity -1,HTTP 200; order ID 7; credit 100.0; post-test display showed $100,Confirmed — F-002,"EV-02-03, EV-02-04, EV-02-09, EV-02-11"
+T-011,Shop / verification,Read order history after negative-quantity request to verify order ID 7,No order-history read-back after order ID 7 captured,Not tested,Available order-history capture shows the earlier normal order ID 6 only
+T-012,Property-level / read,GET authenticated user's profile video details,HTTP 200; response included conversion_params -v codec h264,Reproduced — F-003,EV-03-01 to EV-03-03
+T-013,Property-level / write,PUT conversion_params h265 and GET same video again,PUT HTTP 200; subsequent GET returned h265,Reproduced — F-004,EV-04-01 to EV-04-09
+T-014,Property-level / cross-account,Read or modify another user's video,Not tested,Not tested,Only Account A own video ID 52 used
+T-015,SSRF / baseline,Submit normal Contact Mechanic request,HTTP 200; mechanic report response returned,Completed,EV-05-01 to EV-05-03
+T-016,SSRF,Set mechanic_api to internal Docker MailHog host,HTTP 200; response included MailHog HTML page,Confirmed — F-005,EV-05-04 to EV-05-06
+T-017,SSRF / extended scope,"Probe other internal services, metadata endpoints, or broad network ranges",Only the MailHog internal web interface was requested,Not tested,"No other internal service, metadata endpoint, or broad destination range was tested"
+T-018,Remediation,Apply fixes and run retest,No remediation or retest evidence captured,Not tested,Findings remain unremediated in this assessment snapshot
+T-019,Authorization / BOLA,Request Account B vehicle location with no Authorization header,No unauthenticated response captured,Not tested,Unauthenticated access control not established
+T-020,Authorization / BOLA,"Attempt vehicle write, update, or delete using another account's vehicle object",No write/update/delete request or response captured,Not tested,The captured test covers vehicle-location read access only
+T-021,Shop / input validation,Submit a larger negative quantity,No response captured,Not tested,Only quantity -1 was tested
+T-022,Shop / input validation,Submit quantity 0,No response captured,Not tested,Zero quantity was not tested
+T-023,Shop / input validation,Submit fractional purchase quantity,No response captured,Not tested,Fractional quantity was not tested
+T-024,Video property / downstream behavior,Determine whether changing conversion_params alters output or causes a downstream security effect,No conversion-output or downstream-effect validation captured,Not tested,The saved evidence establishes only that the property was accepted and persisted

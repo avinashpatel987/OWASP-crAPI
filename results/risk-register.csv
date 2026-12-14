@@ -1,0 +1,6 @@
+Finding ID,Title,Severity,CVSS Version,CVSS Vector,Base Score,Status,Evidence
+F-001,BOLA in vehicle-location API,Medium,CVSS v3.1,CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N,4.3,Confirmed for the captured Account A to Account B vehicle-location request,EV-01-01 through EV-01-07
+F-002,Negative purchase quantity increases account credit,Medium,CVSS v3.1,CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N,4.3,Quantity -1 accepted; response reported credit 100.0 and post-test balance displayed $100,EV-02-01 through EV-02-12
+F-003,Internal video-processing property exposed in profile response,Low,Not scored,,,Observed in the authenticated account owner's profile-video response,EV-03-01 through EV-03-03
+F-004,Internal video-processing property is client-writable,Low,Not scored,,,PUT accepted; follow-up GET confirmed the property update persisted,EV-04-01 through EV-04-09
+F-005,SSRF through Contact Mechanic URL parameter,Medium,CVSS v3.1,CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N,4.3,MailHog HTML returned; Scope:Changed alternative is 5.0 if all remaining metrics are unchanged,EV-05-01 through EV-05-06

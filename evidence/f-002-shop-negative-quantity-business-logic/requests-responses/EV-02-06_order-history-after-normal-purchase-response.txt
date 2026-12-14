@@ -1,0 +1,14 @@
+HTTP/1.1 200 OK
+Server: openresty/1.27.1.2
+Date: Sun, 13 Dec 2026 18:45:31 GMT
+Content-Type: application/json
+Connection: keep-alive
+Allow: GET, HEAD, OPTIONS
+Vary: origin, Cookie
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+Content-Length: 350
+
+{"orders":[{"id":6,"user":{"email":"apitesterA@example.com","number":"9876543210"},"product":{"id":2,"name":"Wheel","price":"10.00","image_url":"images/wheel.svg"},"quantity":1,"status":"delivered","transaction_id":"b287bbc1-4ebd-40ed-a2df-a162f3fd0186","created_on":"2026-12-13T18:45:29.588338"}],"next_offset":null,"previous_offset":null,"count":1}
